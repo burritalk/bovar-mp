@@ -1,0 +1,8 @@
+{
+  "name": "bovar-mp",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vercel dev"
+  }
+}
