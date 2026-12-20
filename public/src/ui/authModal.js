@@ -14,7 +14,7 @@ export function mountAuthModal(container, { onSuccess }) {
         <form id="authForm" class="auth-form">
           <label>Юзернейм <input name="username" required minlength="3" maxlength="20" /></label>
           <label>Пароль <input name="password" type="password" required minlength="6" /></label>
-          <div class="cf-turnstile" data-sitekey="YOUR_TURNSTILE_SITE_KEY" data-callback="onTurnstileSuccess"></div>
+          <div class="cf-turnstile" data-sitekey="0x4AAAAAAG4k6wsetN324yQy" data-callback="onTurnstileSuccess"></div>
           <div class="auth-error" id="authError"></div>
           <button type="submit" class="primary" id="authSubmitBtn">Войти</button>
         </form>
